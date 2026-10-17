@@ -64,4 +64,4 @@
 - **如果你改了代码并通过网络向他人提供服务**（例如把带 Web UI 的代理作为公开服务运行），必须向这些用户提供获取修改后源码的途径（AGPL 第 13 条）；
 - 自己搭、自己用、不对外提供服务，不触发源码提供义务。
 
-第三方依赖许可见各自项目：Netty（Apache-2.0）、Gson（Apache-2.0）、Chart.js（MIT）。`libs/ZenithProxy.jar` 是编译期依赖，不随本项目分发。
+第三方依赖许可见各自项目：Netty（Apache-2.0）、Gson（Apache-2.0）、Chart.js（MIT）。ZenithProxy 通过 `maven.2b2t.vc` 以 `compileOnly` 引入，不随本项目分发。
