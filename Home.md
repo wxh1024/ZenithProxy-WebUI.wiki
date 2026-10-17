@@ -1,6 +1,12 @@
 # ZenithProxy Web UI Wiki
 
-基于浏览器的 [ZenithProxy](https://github.com/ZenithProxy/ZenithProxy) 管理面板插件。后端是 Java 21 + Netty（NIO + SSE），前端是原生 HTML/CSS/JS，不依赖任何前端框架和构建步骤。
+[![Build](https://github.com/wxh1024/ZenithProxy-WebUI/actions/workflows/build.yml/badge.svg)](https://github.com/wxh1024/ZenithProxy-WebUI/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/wxh1024/ZenithProxy-WebUI?sort=semver)](https://github.com/wxh1024/ZenithProxy-WebUI/releases)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0--or--later-blue.svg)](https://github.com/wxh1024/ZenithProxy-WebUI/blob/main/LICENSE)
+[![ZenithProxy](https://img.shields.io/badge/ZenithProxy-plugin-6f42c1)](https://github.com/rfresh2/ZenithProxy)
+[![Java](https://img.shields.io/badge/Java-21-ED8F03?logo=openjdk&logoColor=white)](https://adoptium.net/)
+
+基于浏览器的 [ZenithProxy](https://github.com/rfresh2/ZenithProxy)（2b2t 代理 / 机器人）管理面板插件。后端是 Java 21 + Netty（NIO + SSE），前端是原生 HTML/CSS/JS，不依赖任何前端框架和构建步骤。
 
 > 本项目以 **AGPL-3.0-or-later**（GNU Affero 通用公共许可证 v3 或更高版本）开源，全文见 [LICENSE](https://github.com/wxh1024/ZenithProxy-WebUI/blob/main/LICENSE)。
 
@@ -46,7 +52,8 @@
 - 源码仓库：<https://github.com/wxh1024/ZenithProxy-WebUI>
 - 问题反馈：<https://github.com/wxh1024/ZenithProxy-WebUI/issues>
 - 更新日志：[CHANGELOG.md](https://github.com/wxh1024/ZenithProxy-WebUI/blob/main/CHANGELOG.md)
-- 插件参考：ZenithProxy 主程序与插件 API
+- ZenithProxy 主程序：<https://github.com/rfresh2/ZenithProxy>
+- 官方插件示例：<https://github.com/rfresh2/ZenithProxyExamplePlugin>
 
 ## 许可证
 
