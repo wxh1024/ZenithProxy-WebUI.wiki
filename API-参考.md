@@ -1,5 +1,3 @@
-# API 参考
-
 所有接口都在同一个 HTTP 服务上，无需额外前缀。响应体统一由 Gson 序列化，`Content-Type: application/json; charset=utf-8`（SSE 例外）。所有响应都带 `Access-Control-Allow-Origin: *`。
 
 ## 认证方式
